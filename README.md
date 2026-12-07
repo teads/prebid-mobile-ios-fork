@@ -1,3 +1,24 @@
+> [!NOTE]
+> **Teads fork of [prebid/prebid-mobile-ios](https://github.com/prebid/prebid-mobile-ios).** Used for Teads tests and demo changes. Not a Teads SDK release.
+>
+> **Branches**
+> - `teads-fork`: default branch. All Teads changes go here, through pull requests.
+> - `main`: exact mirror of upstream `master`, README included. Never commit or merge into it. It only moves when it is synced with upstream.
+>
+> **Updating from upstream**
+> 1. Sync `main` with upstream `master`. With `upstream` pointing to the Prebid repo and `origin` to this fork:
+>    ```
+>    git fetch upstream
+>    git push origin upstream/master:main
+>    ```
+> 2. Open a PR that merges `main` into `teads-fork`. Merge, don't rebase: `teads-fork` is shared.
+>
+> **Keeping syncs easy**
+> - Prefer new files in Teads folders (`teads` packages, `scripts/teads/`, `Examples/Teads/`) over edits to upstream files.
+> - Keep unavoidable edits to upstream files small.
+> - Send generic fixes upstream instead of carrying them here.
+> - Don't commit internal hostnames, IPs or credentials. This repo is public.
+
 # Prebid Mobile iOS SDK
 
 To work with Prebid Mobile, you will need access to a Prebid Server. See [this page](https://docs.prebid.org/prebid-server/overview/prebid-server-overview.html) for options.
